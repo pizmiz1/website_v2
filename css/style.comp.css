@@ -522,12 +522,17 @@ body {
   }
 }
 .main_projects_card_header_text {
-  flex: 1 0;
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: center;
   min-width: 0;
 }
 .main_projects_card_header_text_title {
   font-size: 3rem;
   font-weight: 600;
+  line-height: 1.1;
+  overflow: hidden;
 }
 .main_projects_card_header_text_subtitle {
   font-size: 2rem;
@@ -537,7 +542,7 @@ body {
   text-overflow: ellipsis;
 }
 .main_projects_card_description {
-  margin-top: 2rem;
+  margin-top: 1rem;
   font-size: 1.4rem;
 }
 .main_projects_card_chips {
